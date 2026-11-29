@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/rlnyzz/devops-ci-app"
+app_tag: "7174a40a4ea44bcabce0b25f00695f6dcff6d15c"  
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
